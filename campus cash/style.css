@@ -1,0 +1,45 @@
+:root {
+    color-scheme: dark;
+}
+
+body {
+    min-height: 100vh;
+    background-image: radial-gradient(circle at top left, rgba(99, 102, 241, 0.18), transparent 24%),
+                      radial-gradient(circle at bottom right, rgba(79, 70, 229, 0.12), transparent 22%),
+                      linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+    background-attachment: fixed;
+}
+
+#app {
+    min-height: 100vh;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+button,
+input,
+select,
+textarea {
+    transition: all 180ms ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #6366f1;
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
